@@ -1,0 +1,13 @@
+{
+  "extensions": [
+    {
+      "id": "timestamps",
+      "name": "Timestamps",
+      "version": "1.0.0",
+      "author": "Hallow",
+      "description": "Turn \"in 2 hours\" or \"friday 8pm\" into Discord timestamps that show in everyone's own time zone.",
+      "hosts": [],
+      "sha256": "c9d7bc75e9e8c4a11145a76f56e4462515fe7cbf27c4f268a325acdc1aa6c50a"
+    }
+  ]
+}
